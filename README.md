@@ -38,7 +38,7 @@ Robotics student (Kwangwoon University) and embedded systems engineer on **ROːB
 
 <!-- 📸 Add a demo GIF/photo here, e.g. assets/rescue-robot.gif -->
 
-**Search-and-rescue robot — 3× 1st place, RoboCup Rescue League semifinalist.**
+**Search-and-rescue robot — 🥇 1st place at 국방로봇경진대회 2025 & 2026 and 극한로봇경진대회 2025; semifinalist at RoboCup Rescue League 2026.**
 
 - Designed the inter-board communication middleware and real-time control protocol tying the robot's distributed embedded system together — a core contributor to the wins. *(Private per team policy.)*
 - Built the embedded circuit design for the platform.
