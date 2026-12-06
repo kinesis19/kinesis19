@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://github.com/kinesis19/kinesis19/assets/90908098/fe753219-32f4-4c6a-8941-eecb351340fe" alt="header"/>
-</p>
-
 <h1 align="center">Kinesis Akashic</h1>
 <p align="center">Robotics Engineer in training — Embedded Systems · Real-Time Communication · Intelligent Robots</p>
 
